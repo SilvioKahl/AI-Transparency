@@ -1,0 +1,483 @@
+/* AI course labelling badge (local_zsk_ai_generated) */
+.local-zsk-ai-generated-badge {
+    display: inline-block;
+    position: relative;
+    margin-left: 0.35rem;
+    padding: 0.12rem 0.45rem;
+    font-size: 0.68rem;
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    border-radius: 0.25rem;
+    background: #3949ab;
+    color: #fff;
+    vertical-align: middle;
+    white-space: nowrap;
+    cursor: help;
+}
+
+/* Pseudo-tooltips disabled – floating JS tooltip (bindZskFloatingTooltips) is used instead. */
+.local-zsk-ai-generated-badge[data-tooltip]::after {
+    content: none !important;
+    display: none !important;
+}
+
+.local-zsk-ai-generated-badge[data-tooltip]:hover,
+.local-zsk-ai-generated-badge[data-tooltip]:focus,
+.local-zsk-ai-generated-badge[data-tooltip]:focus-visible {
+    z-index: 10000;
+}
+
+.local-zsk-ai-generated-badge[data-tooltip]:focus {
+    outline: 2px solid #7986cb;
+    outline-offset: 2px;
+}
+
+.local-zsk-ai-generated-float-tooltip {
+    position: fixed;
+    z-index: 100000;
+    width: max-content;
+    max-width: 17.5rem;
+    padding: 0.55rem 0.75rem;
+    font-size: 0.78rem;
+    font-weight: 500;
+    line-height: 1.45;
+    color: #1a237e;
+    background: #fff;
+    border: 1px solid #c5cae9;
+    border-radius: 0.4rem;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16), 0 2px 6px rgba(57, 73, 171, 0.14);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.15s ease, visibility 0.15s ease;
+}
+
+.local-zsk-ai-generated-float-tooltip.is-visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.local-zsk-ai-generated-float-tooltip-activity {
+    color: #1b5e20;
+    border-color: #a5d6a7;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16), 0 2px 6px rgba(46, 125, 50, 0.14);
+}
+
+/* Course activities: badge above Moodle stretched-link hit area (Boost 4.x). */
+.course-content .local-zsk-ai-badge-anchor-wrap {
+    position: relative;
+    z-index: 5;
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 0.35rem;
+    pointer-events: auto;
+}
+
+.course-content .local-zsk-ai-badge-anchor-wrap .local-zsk-ai-generated-badge {
+    position: relative;
+    z-index: 5;
+    pointer-events: auto;
+}
+
+.course-content .activityname,
+.course-content .activity-name-area,
+.course-content [data-region="activity-name"] {
+    position: relative;
+}
+
+.course-content .activityname > a.aalink.stretched-link::after,
+.course-content a.aalink.stretched-link::after {
+    z-index: 1;
+}
+
+/* Course card / tile layout: badge below the title. */
+.local-tiles2-category-card-body .local-zsk-ai-generated-badge-tile-body,
+.local-zsk-ai-generated-badge-tile-body {
+    display: block;
+    margin: 0.4rem 0 0.55rem;
+    width: fit-content;
+    font-size: 0.75rem;
+    padding: 0.18rem 0.55rem;
+    margin-left: 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+.local-zsk-ai-generated-badge-tile-body[data-tooltip]::after,
+.local-tiles2-category-card .local-zsk-ai-generated-badge[data-tooltip]::after,
+a[href*="course/view.php"] .local-zsk-ai-generated-badge-tile-body[data-tooltip]::after {
+    left: 0;
+    bottom: auto;
+    top: calc(100% + 0.45rem);
+    transform: none;
+}
+
+.local-zsk-ai-generated-badge-header-inline {
+    font-size: 0.95rem;
+    padding: 0.2rem 0.65rem;
+    margin-left: 0.5rem;
+    vertical-align: middle;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.local-zsk-ai-generated-course-notice {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+    margin: 0 0 1.25rem;
+    padding: 0.9rem 1.15rem;
+    border: 1px solid #9fa8da;
+    border-left: 5px solid #3949ab;
+    border-radius: 0.4rem;
+    background: linear-gradient(90deg, #e8eaf6 0%, #f5f5f5 100%);
+    color: #1a237e;
+    box-shadow: 0 2px 6px rgba(57, 73, 171, 0.12);
+}
+
+.local-zsk-ai-generated-badge-header {
+    font-size: 1rem;
+    padding: 0.35rem 0.85rem;
+    margin: 0;
+    flex-shrink: 0;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+}
+
+.local-zsk-ai-generated-notice-text {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.45;
+}
+
+.local-zsk-ai-generated-meta-details {
+    flex-basis: 100%;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.2rem 1rem;
+    margin: 0.35rem 0 0;
+    font-size: 0.92rem;
+    font-weight: 500;
+}
+
+.local-zsk-ai-generated-meta-details dt {
+    margin: 0;
+    font-weight: 600;
+}
+
+.local-zsk-ai-generated-meta-details dd {
+    margin: 0;
+}
+
+.local-zsk-ai-generated-disclaimer {
+    flex-basis: 100%;
+    margin-top: 0.35rem;
+    font-size: 0.95rem;
+    font-style: italic;
+    line-height: 1.45;
+}
+
+.local-zsk-ai-generated-learner-notice {
+    flex-basis: 100%;
+    margin-top: 0.5rem;
+    padding-top: 0.55rem;
+    border-top: 1px solid rgba(57, 73, 171, 0.2);
+    font-size: 0.92rem;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.local-zsk-ai-generated-activity-notice .local-zsk-ai-generated-learner-notice {
+    border-top-color: rgba(46, 125, 50, 0.25);
+}
+
+.local-zsk-ai-generated-course-activity-meta {
+    display: block;
+    width: 100%;
+    max-width: none;
+    clear: both;
+    box-sizing: border-box;
+    margin: 0.55rem 0 0.15rem;
+    grid-column: 1 / -1;
+}
+
+.activity-item > .local-zsk-ai-generated-course-activity-meta,
+.mod-indent-outer > .local-zsk-ai-generated-course-activity-meta,
+.activity > .local-zsk-ai-generated-course-activity-meta {
+    flex: 0 0 100%;
+}
+
+.activity-grid + .local-zsk-ai-generated-course-activity-meta,
+.activity-content + .local-zsk-ai-generated-course-activity-meta {
+    margin-top: 0.45rem;
+}
+
+.local-zsk-ai-generated-course-activity-meta-summary {
+    display: block;
+    cursor: pointer;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #1b5e20;
+    list-style: none;
+    line-height: 1.35;
+    padding: 0.1rem 0;
+}
+
+.local-zsk-ai-generated-course-activity-meta-summary::-webkit-details-marker {
+    display: none;
+}
+
+.local-zsk-ai-generated-course-activity-meta-summary-text::before {
+    content: "▸ ";
+    display: inline-block;
+    transition: transform 0.15s ease;
+}
+
+.local-zsk-ai-generated-course-activity-meta[open] .local-zsk-ai-generated-course-activity-meta-summary-text::before {
+    transform: rotate(90deg);
+}
+
+.local-zsk-ai-generated-course-activity-meta-panel {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 0.45rem;
+    padding: 0.65rem 0.85rem;
+    border: 1px solid #c8e6c9;
+    border-left: 4px solid #2e7d32;
+    border-radius: 0.35rem;
+    background: #f1f8e9;
+    color: #1b5e20;
+    font-size: 0.88rem;
+    line-height: 1.45;
+}
+
+.local-zsk-ai-generated-course-activity-meta-panel .local-zsk-ai-generated-meta-details {
+    display: block;
+    margin-top: 0;
+    font-size: 0.86rem;
+}
+
+.local-zsk-ai-generated-course-activity-meta-panel .local-zsk-ai-generated-meta-details dt {
+    margin: 0.35rem 0 0.05rem;
+    font-weight: 600;
+}
+
+.local-zsk-ai-generated-course-activity-meta-panel .local-zsk-ai-generated-meta-details dt:first-child {
+    margin-top: 0;
+}
+
+.local-zsk-ai-generated-course-activity-meta-panel .local-zsk-ai-generated-meta-details dd {
+    margin: 0 0 0.15rem;
+}
+
+.local-zsk-ai-generated-course-activity-meta-panel .local-zsk-ai-generated-disclaimer,
+.local-zsk-ai-generated-course-activity-meta-panel .local-zsk-ai-generated-learner-notice {
+    margin-top: 0.45rem;
+    padding-top: 0.45rem;
+    border-top: 1px solid rgba(46, 125, 50, 0.2);
+    font-size: 0.86rem;
+}
+
+.local-zsk-ai-generated-notice-text-compact {
+    font-size: 0.86rem;
+    font-weight: 500;
+}
+
+.page-header-headings .local-zsk-ai-generated-badge-header-inline,
+#page-header .local-zsk-ai-generated-badge-header-inline {
+    vertical-align: middle;
+}
+
+body.local-zsk-ai-generated-course-flagged .page-header-headings,
+body.local-zsk-ai-generated-course-flagged #page-header .page-header-headings {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+/* Activity-level badge: green background. */
+.local-zsk-ai-generated-badge-activity {
+    background: #2e7d32;
+}
+
+.local-zsk-ai-generated-badge-activity[data-tooltip]:focus {
+    outline-color: #66bb6a;
+}
+
+.local-zsk-ai-generated-activity-notice {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+    margin: 0 0 1.25rem;
+    padding: 0.9rem 1.15rem;
+    border: 1px solid #a5d6a7;
+    border-left: 5px solid #2e7d32;
+    border-radius: 0.4rem;
+    background: linear-gradient(90deg, #e8f5e9 0%, #f5f5f5 100%);
+    color: #1b5e20;
+    box-shadow: 0 2px 6px rgba(46, 125, 50, 0.12);
+}
+
+.local-zsk-ai-generated-badge-activity[data-tooltip]::after {
+    color: #1b5e20;
+    border-color: #a5d6a7;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16), 0 2px 6px rgba(46, 125, 50, 0.14);
+}
+
+/* Course page: tooltip below badge (Boost/Moodle 4.x clips upward tooltips in activity rows). */
+.local-zsk-ai-generated-badge-course-module[data-tooltip]::after,
+.course-content .local-zsk-ai-generated-badge-activity[data-tooltip]::after,
+li.activity .local-zsk-ai-generated-badge-activity[data-tooltip]::after {
+    left: 0;
+    bottom: auto;
+    top: calc(100% + 0.45rem);
+    transform: none;
+    z-index: 10001;
+}
+
+/* Lift hovered activity row so tooltip is not covered by the next activity's badge. */
+.course-content li.activity:has(.local-zsk-ai-generated-badge:hover),
+.course-content li.activity:has(.local-zsk-ai-generated-badge:focus),
+.course-content li.activity:has(.local-zsk-ai-generated-badge:focus-within),
+.course-content .activity-item:has(.local-zsk-ai-generated-badge:hover),
+.course-content .activity-item:has(.local-zsk-ai-generated-badge:focus),
+.course-content .activity-item:has(.local-zsk-ai-generated-badge:focus-within) {
+    position: relative;
+    z-index: 200;
+}
+
+body.path-course-view #region-main,
+body.path-course-view .course-content,
+body.path-course-view [data-region="course-content"],
+.course-content,
+.course-content .section,
+.course-content .section .content,
+.course-content .activities,
+.course-content ul.section,
+.course-content li.activity,
+.course-content .activity-item,
+.course-content .activity-basis,
+.course-content .activity-grid,
+.course-content .activity-name-area,
+.course-content .activity-altcontent,
+.course-content .mod-indent-outer,
+.course-content .activityname,
+.course-content .activityinstance {
+    overflow: visible;
+}
+
+.local-zsk-ai-generated-badge-course-module {
+    position: relative;
+}
+
+.local-zsk-ai-generated-dashboard-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 0 0 1.5rem;
+}
+
+.local-zsk-ai-generated-dashboard-card {
+    min-width: 9rem;
+    padding: 0.85rem 1rem;
+    border: 1px solid #d7dce1;
+    border-radius: 0.45rem;
+    background: #f8f9fa;
+}
+
+.local-zsk-ai-generated-dashboard-card-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.local-zsk-ai-generated-dashboard-card-label {
+    margin-top: 0.25rem;
+    font-size: 0.85rem;
+    color: #5c6770;
+}
+
+.local-zsk-ai-generated-dashboard-table,
+.local-zsk-ai-generated-audit-table {
+    width: 100%;
+}
+
+.local-zsk-ai-generated-dashboard-modtype {
+    font-size: 0.8rem;
+    color: #5c6770;
+}
+
+/* Forum posts: tooltip below badge (post header clips upward tooltips). */
+.forum-post-core .local-zsk-ai-submission-list-wrap .local-zsk-ai-generated-badge[data-tooltip]::after,
+.forum-post-container .local-zsk-ai-submission-list-wrap .local-zsk-ai-generated-badge[data-tooltip]::after,
+article[data-post-id] .local-zsk-ai-submission-list-wrap .local-zsk-ai-generated-badge[data-tooltip]::after,
+#region-main .forum-post-core .local-zsk-ai-submission-list-badge[data-tooltip]::after {
+    left: 0;
+    bottom: auto;
+    top: calc(100% + 0.45rem);
+    transform: none;
+}
+
+.forum-post-core,
+.forum-post-container,
+article[data-post-id],
+.post-content-container {
+    overflow: visible;
+}
+
+article[data-post-id]:has(.local-zsk-ai-submission-list-wrap .local-zsk-ai-generated-badge:hover),
+article[data-post-id]:has(.local-zsk-ai-submission-list-wrap .local-zsk-ai-generated-badge:focus),
+article[data-post-id]:has(.local-zsk-ai-submission-list-wrap .local-zsk-ai-generated-badge:focus-within),
+.forum-post-core:has(.local-zsk-ai-submission-list-wrap .local-zsk-ai-generated-badge:hover),
+.forum-post-container:has(.local-zsk-ai-submission-list-wrap .local-zsk-ai-generated-badge:hover) {
+    position: relative;
+    z-index: 40;
+}
+
+.local-zsk-ai-submission-list-wrap {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 0.35rem;
+}
+
+.local-zsk-ai-submission-list-badge {
+    font-size: 0.68rem;
+}
+
+.wiki_headingtitle .local-zsk-ai-submission-list-wrap,
+.concept .local-zsk-ai-submission-list-wrap,
+.concept h3 .local-zsk-ai-submission-list-wrap {
+    margin-left: 0.5rem;
+}
+
+.local-zsk-ai-submission-panel {
+    margin: 1rem 0;
+    padding: 1rem 1.15rem;
+    border: 1px solid #c5cae9;
+    border-left: 4px solid #3949ab;
+    border-radius: 0.35rem;
+    background: #f5f7ff;
+}
+
+.local-zsk-ai-submission-panel strong {
+    display: block;
+    margin-bottom: 0.65rem;
+    font-size: 1rem;
+    color: #1a237e;
+}
+
+.local-zsk-ai-submission-panel > div {
+    margin-bottom: 0.55rem;
+}
+
+.local-zsk-ai-submission-list {
+    margin: 0.35rem 0 0 1.1rem;
+    padding: 0;
+}
+
+.local-zsk-ai-submission-value {
+    margin-top: 0.2rem;
+    white-space: pre-wrap;
+}
